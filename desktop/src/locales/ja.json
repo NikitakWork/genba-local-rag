@@ -1,0 +1,72 @@
+{
+  "app": {
+    "title": "Genba",
+    "tagline": "日本産業用RAG"
+  },
+  "nav": {
+    "dashboard": "ダッシュボード",
+    "documents": "ドキュメント",
+    "retrieval": "検索"
+  },
+  "dashboard": {
+    "title": "Genba Industrial RAG",
+    "subtitle": "日本産業用ナレッジ拡張生成システム",
+    "modules": {
+      "corpus": "コーパス",
+      "corpus_desc": "産業文書、マニュアル、保守ログを取り込む",
+      "retrieval": "検索",
+      "retrieval_desc": "取り込まれたコーパスに対するハイブリッドBM25＋密ベクトル検索",
+      "qa": "Q&A",
+      "qa_desc": "産業知識ベースに日本語で質問する"
+    },
+    "status": {
+      "title": "システムステータス",
+      "backend": "バックエンド: 稼働中",
+      "offline": "バックエンド: オフライン",
+      "live": "接続済み (127.0.0.1:8003)",
+      "mode": "オフライン"
+    }
+  },
+  "status": {
+    "ok": "API OK",
+    "offline": "API オフライン",
+    "checking": "確認中..."
+  },
+  "documents": {
+    "title": "ドキュメントインデックス",
+    "subtitle": "取り込み済み技術文書",
+    "upload": "ドキュメントをアップロード",
+    "uploading": "アップロード中...",
+    "drop": "ここにドキュメントをドラッグ＆ドロップ、またはクリックして選択",
+    "supported": "対応形式: PDF, TXT, CSV, XLSX (最大 50 MB)",
+    "name": "ファイル名",
+    "type": "形式",
+    "role": "ロール",
+    "size": "サイズ",
+    "chunks": "チャンク",
+    "ingested": "取り込み日時",
+    "empty": "インデックスされたドキュメントはまだありません",
+    "error": "ドキュメント一覧の取得に失敗しました"
+  },
+  "retrieval": {
+    "title": "ドキュメント検索",
+    "subtitle": "日本産業ナレッジベースを検索",
+    "query": "クエリ",
+    "query_placeholder": "日本語の技術クエリを入力…",
+    "top_k": "Top K",
+    "run": "検索を実行",
+    "running": "検索中…",
+    "result": "検索結果",
+    "score": "スコア",
+    "source": "出典",
+    "snippet": "スニペット",
+    "no_results": "結果が見つかりませんでした"
+  },
+  "demo": {
+    "title": "バックエンド未接続",
+    "desc": "127.0.0.1:8003 の Genba API に接続できません。FastAPI サーバーを起動してください。"
+  },
+  "language": {
+    "current": "言語"
+  }
+}

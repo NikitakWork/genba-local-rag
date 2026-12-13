@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-industrial-bg text-industrial-ink text-sm;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply border border-industrial-border bg-industrial-surface rounded-md shadow-sm;
+  }
+  .panel-body {
+    @apply p-5;
+  }
+  .panel-header {
+    @apply flex items-center gap-2 pb-3 border-b border-industrial-border;
+  }
+  .panel-title {
+    @apply text-xs font-semibold uppercase tracking-wider text-industrial-ink-secondary;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-xs font-medium rounded-sm border border-industrial-border transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply bg-industrial-accent text-white border-industrial-accent hover:bg-industrial-accent-hover;
+  }
+  .btn-ghost {
+    @apply bg-industrial-surface text-industrial-ink hover:bg-industrial-elevated;
+  }
+  .input {
+    @apply w-full px-3 py-2 text-sm bg-industrial-surface border border-industrial-border-strong text-industrial-ink rounded-sm placeholder:text-industrial-ink-muted focus:outline-none focus:ring-2 focus:ring-industrial-accent/20 focus:border-industrial-accent;
+  }
+  .label {
+    @apply block text-xs font-medium text-industrial-ink-secondary mb-1.5;
+  }
+  .table {
+    @apply w-full text-left border-collapse text-sm;
+  }
+  .table th {
+    @apply py-2.5 px-3 border-b border-industrial-border text-xs font-semibold uppercase tracking-wider text-industrial-ink-muted bg-industrial-elevated/50;
+  }
+  .table td {
+    @apply py-3 px-3 border-b border-industrial-border;
+  }
+  .drop-zone {
+    @apply flex flex-col items-center justify-center p-8 border-2 border-dashed border-industrial-border-strong rounded-md bg-industrial-surface hover:border-industrial-accent hover:bg-industrial-accent-soft/30 cursor-pointer transition-colors;
+  }
+  .mono-digit {
+    font-variant-numeric: tabular-nums;
+  }
+}

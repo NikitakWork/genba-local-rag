@@ -1,0 +1,20 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local indexes & runtime artifacts
+vector_index.faiss
+vector_index.json
+bm25_index.json
+*.tmp
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
+*.log

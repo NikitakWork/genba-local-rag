@@ -1,0 +1,99 @@
+{
+  "app": {
+    "title": "Genba",
+    "tagline": "Enterprise Industrial RAG"
+  },
+  "nav": {
+    "workspace": "Workspace",
+    "dashboard": "Dashboard",
+    "documents": "Documents",
+    "retrieval": "Q&A & Retrieval"
+  },
+  "roles": {
+    "operator": "Operator",
+    "technician": "Technician",
+    "administrator": "Admin"
+  },
+  "rbac": {
+    "role_switcher": "Active RBAC Role"
+  },
+  "dashboard": {
+    "title": "Genba Enterprise RAG",
+    "subtitle": "Local evidence-grounded technical documentation search with RBAC access control",
+    "ask_cta": "Ask Knowledge Base",
+    "cards": {
+      "engine": "Retrieval Mode",
+      "llm": "Local LLM & Embedder",
+      "corpus": "Indexed Corpus",
+      "docs_unit": "docs",
+      "chunks_unit": "vector chunks",
+      "rbac": "Active RBAC Role"
+    },
+    "rbac": {
+      "admin_desc": "Full access to Operator, Technician, and Administrator documents.",
+      "tech_desc": "Access to Operator and Technician maintenance documentation.",
+      "op_desc": "Access limited to Operator-level shop-floor manuals."
+    },
+    "modules": {
+      "corpus": "1. Document Ingestion",
+      "corpus_desc": "Ingest PDF, TXT, CSV, and XLSX technical manuals with SHA-256 deduplication and role-level access tags.",
+      "retrieval": "2. Hybrid Search + RBAC",
+      "retrieval_desc": "Combines BM25 keyword matching and dense multilingual-e5-base FAISS vectors via Reciprocal Rank Fusion with strict pre-retrieval RBAC filtering.",
+      "qa": "3. Grounded Q&A & Abstention",
+      "qa_desc": "Local Ollama inference cites exact source chunks and automatically abstains when evidence is missing or restricted."
+    },
+    "status": {
+      "backend": "Backend API: Connected",
+      "offline": "Backend API: Offline",
+      "mode": "unreachable"
+    }
+  },
+  "status": {
+    "ok": "API OK",
+    "offline": "API Offline",
+    "checking": "Connecting..."
+  },
+  "documents": {
+    "title": "Document Index",
+    "subtitle": "Documents visible to active RBAC role",
+    "access_level": "Access level:",
+    "upload": "Upload Document",
+    "uploading": "Indexing...",
+    "refresh": "Refresh",
+    "drop": "Drag and drop a technical document here, or click to browse",
+    "supported": "PDF, TXT, CSV, XLSX · Automatically chunked & indexed into BM25 + FAISS",
+    "table_title": "Indexed Corpus",
+    "visible_count": "accessible",
+    "name": "Document",
+    "status": "Index Status",
+    "indexed_badge": "BM25 + FAISS",
+    "role": "RBAC Role",
+    "type": "Format",
+    "ingested": "Ingested",
+    "empty": "No documents accessible for this role yet."
+  },
+  "retrieval": {
+    "title": "Evidence-Grounded Q&A",
+    "subtitle": "Hybrid BM25 + FAISS retrieval and local LLM synthesis under role",
+    "query": "Technical Question",
+    "query_placeholder": "Ask a question about equipment specs, maintenance, or procedures…",
+    "top_k": "Top K",
+    "run": "Ask RAG",
+    "running": "Analyzing…",
+    "error_title": "Request Failed",
+    "abstention_title": "Abstention · Insufficient Data",
+    "abstention_hint": "No matching evidence was found within the documents accessible to your current RBAC role.",
+    "answer_title": "Evidence-Grounded Answer",
+    "chunks_used": "chunks",
+    "citations_title": "Source Citations",
+    "sources_count": "sources",
+    "chunk_label": "Chunk",
+    "page_label": "Page",
+    "show_fragment": "Expand",
+    "hide_fragment": "Hide",
+    "gaps_title": "Coverage Notes"
+  },
+  "language": {
+    "current": "Language"
+  }
+}

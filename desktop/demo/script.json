@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "title": "GENBA Industrial RAG Demo",
+  "url": "http://localhost:5177/",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "steps": [
+    {
+      "action": "wait",
+      "ms": 1200,
+      "caption": "GENBA Dashboard: Local Hybrid RAG (qwen2.5:3b + E5)",
+      "pauseAfter": 400,
+      "zoom": false
+    },
+    {
+      "action": "click",
+      "target": {
+        "role": "button",
+        "name": "Documents",
+        "css": "aside nav button:nth-of-type(2)",
+        "point": {
+          "x": 127,
+          "y": 175
+        },
+        "describe": "button \"Documents\""
+      },
+      "caption": "Documents under Operator role (1 doc visible)",
+      "pauseAfter": 1200,
+      "zoom": true
+    },
+    {
+      "action": "click",
+      "target": {
+        "role": "button",
+        "name": "Admin",
+        "css": "header [role='group'] button:nth-of-type(3)",
+        "point": {
+          "x": 1254,
+          "y": 30
+        },
+        "describe": "button \"Admin\""
+      },
+      "caption": "Switch RBAC role to Admin — restricted doc appears",
+      "pauseAfter": 1600,
+      "zoom": true
+    },
+    {
+      "action": "click",
+      "target": {
+        "role": "button",
+        "name": "Operator",
+        "css": "header [role='group'] button:nth-of-type(1)",
+        "point": {
+          "x": 1095,
+          "y": 30
+        },
+        "describe": "button \"Operator\""
+      },
+      "caption": "Switch back to Operator role",
+      "pauseAfter": 700,
+      "zoom": true
+    },
+    {
+      "action": "click",
+      "target": {
+        "role": "button",
+        "name": "Q&A & Retrieval",
+        "css": "aside nav button:nth-of-type(3)",
+        "point": {
+          "x": 127,
+          "y": 215
+        },
+        "describe": "button \"Q&A & Retrieval\""
+      },
+      "caption": "Open Evidence-Grounded Q&A",
+      "pauseAfter": 700,
+      "zoom": true
+    },
+    {
+      "action": "type",
+      "text": "Какое номинальное рабочее давление у насоса HP-200?",
+      "target": {
+        "css": "#rag-query-input",
+        "point": {
+          "x": 600,
+          "y": 195
+        },
+        "describe": "textbox \"Technical Question\""
+      },
+      "clear": true,
+      "caption": "Ask technical question",
+      "pauseAfter": 500,
+      "zoom": true
+    },
+    {
+      "action": "click",
+      "target": {
+        "css": "form button[type='submit']",
+        "point": {
+          "x": 1310,
+          "y": 195
+        },
+        "describe": "button \"Ask RAG\""
+      },
+      "caption": "Local LLM generates grounded answer",
+      "pauseAfter": 6500,
+      "zoom": false
+    },
+    {
+      "action": "click",
+      "target": {
+        "css": "button:has-text('hydraulic_pump_hp200_manual.txt')",
+        "point": {
+          "x": 600,
+          "y": 480
+        },
+        "describe": "citation card \"hydraulic_pump_hp200_manual.txt\""
+      },
+      "caption": "Expand source citation",
+      "pauseAfter": 1800,
+      "zoom": false
+    },
+    {
+      "action": "type",
+      "text": "Какой сервисный код разблокировки калибровки шпинделя CNC-500?",
+      "target": {
+        "css": "#rag-query-input",
+        "point": {
+          "x": 600,
+          "y": 195
+        },
+        "describe": "textbox \"Technical Question\""
+      },
+      "clear": true,
+      "caption": "Ask Admin-only question as Operator",
+      "pauseAfter": 500,
+      "zoom": true
+    },
+    {
+      "action": "click",
+      "target": {
+        "css": "form button[type='submit']",
+        "point": {
+          "x": 1310,
+          "y": 195
+        },
+        "describe": "button \"Ask RAG\""
+      },
+      "caption": "RBAC + Abstention Guard blocks hallucination",
+      "pauseAfter": 6000,
+      "zoom": false
+    },
+    {
+      "action": "click",
+      "target": {
+        "role": "button",
+        "name": "Admin",
+        "css": "header [role='group'] button:nth-of-type(3)",
+        "point": {
+          "x": 1254,
+          "y": 30
+        },
+        "describe": "button \"Admin\""
+      },
+      "caption": "Switch RBAC role to Admin",
+      "pauseAfter": 500,
+      "zoom": true
+    },
+    {
+      "action": "click",
+      "target": {
+        "css": "form button[type='submit']",
+        "point": {
+          "x": 1310,
+          "y": 195
+        },
+        "describe": "button \"Ask RAG\""
+      },
+      "caption": "Admin receives exact code ADM-8841 with citation",
+      "pauseAfter": 6500,
+      "zoom": false
+    }
+  ]
+}

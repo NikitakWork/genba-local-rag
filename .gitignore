@@ -1,0 +1,39 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Build & desktop artifacts
+dist/
+build/
+target/
+src-tauri/target/
+
+# Local indexes, logs & media
+vector_index.faiss
+vector_index.json
+bm25_index.json
+*.log
+*.tmp
+.DS_Store
+
+# Environment & secrets
+.env
+.env.*
+*.env.*
+
+# Heavy model weights & binary recordings
+*.pt
+*.pth
+*.onnx
+*.npy
+*.gguf
+*.bin
+*.safetensors
+*.mp4
+desktop/demo/events.json

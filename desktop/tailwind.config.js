@@ -1,0 +1,63 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        industrial: {
+          bg: '#f8fafc',
+          surface: '#ffffff',
+          elevated: '#f1f5f9',
+          border: '#e2e8f0',
+          'border-strong': '#cbd5e1',
+          ink: '#0f172a',
+          'ink-secondary': '#475569',
+          'ink-muted': '#64748b',
+          accent: '#1d4ed8',
+          'accent-hover': '#1e40af',
+          'accent-soft': '#eff6ff',
+          ok: '#059669',
+          'ok-soft': '#ecfdf5',
+          warn: '#b45309',
+          'warn-soft': '#fffbeb',
+          danger: '#dc2626',
+          'danger-soft': '#fef2f2',
+        },
+        genba: {
+          bg: '#f8fafc',
+          surface: '#ffffff',
+          elevated: '#f1f5f9',
+          border: '#e2e8f0',
+          ink: '#0f172a',
+          'ink-muted': '#64748b',
+          inkMuted: '#64748b',
+          accent: '#1d4ed8',
+          ok: '#059669',
+          warn: '#b45309',
+          danger: '#dc2626',
+        },
+      },
+      fontFamily: {
+        sans: [
+          'Inter',
+          '-apple-system',
+          'BlinkMacSystemFont',
+          'Segoe UI',
+          'Roboto',
+          'Helvetica Neue',
+          'Arial',
+          'sans-serif',
+        ],
+        mono: ['JetBrains Mono', 'SF Mono', 'Menlo', 'ui-monospace', 'monospace'],
+      },
+      borderRadius: {
+        none: '0',
+        xs: '4px',
+        sm: '6px',
+        md: '8px',
+        lg: '10px',
+      },
+    },
+  },
+  plugins: [],
+}

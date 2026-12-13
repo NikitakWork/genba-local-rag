@@ -1,0 +1,6 @@
+{
+  "answer": "This is a deterministic offline response for testing.",
+  "citations": [
+    {"source": "test_doc_001", "page": 1, "chunk_index": 0, "content_snippet": "Test content for offline mode"}
+  ]
+}

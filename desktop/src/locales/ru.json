@@ -1,0 +1,100 @@
+{
+  "app": {
+    "title": "Genba",
+    "tagline": "Корпоративный промышленный RAG"
+  },
+  "nav": {
+    "workspace": "Рабочая область",
+    "dashboard": "Обзор",
+    "documents": "Документы",
+    "retrieval": "Вопросы и RAG"
+  },
+  "roles": {
+    "operator": "Operator",
+    "technician": "Technician",
+    "administrator": "Admin"
+  },
+  "rbac": {
+    "role_switcher": "Активная RBAC-роль"
+  },
+  "dashboard": {
+    "title": "Genba Enterprise RAG",
+    "subtitle": "Локальный поиск по технической документации с опорой на источники и контролем доступа RBAC",
+    "ask_cta": "Задать вопрос",
+    "cards": {
+      "engine": "Режим поиска",
+      "llm": "Локальная LLM и эмбеддер",
+      "corpus": "Индекс корпуса",
+      "docs_unit": "док.",
+      "chunks_unit": "векторных фрагментов",
+      "rbac": "Активная RBAC-роль"
+    },
+    "rbac": {
+      "admin_desc": "Полный доступ к документам Operator, Technician и Administrator.",
+      "tech_desc": "Доступ к цеховым инструкциям Operator и регламентам ТО Technician.",
+      "op_desc": "Доступ ограничен документами уровня Operator."
+    },
+    "modules": {
+      "corpus": "1. Загрузка и индексация",
+      "corpus_desc": "Поддержка PDF, TXT, CSV и XLSX с дедупликацией SHA-256 и привязкой RBAC-роли доступа.",
+      "retrieval": "2. Гибридный поиск + RBAC",
+      "retrieval_desc": "Объединение BM25 и векторного поиска FAISS (multilingual-e5-base) через RRF с фильтрацией по роли до генерации.",
+      "qa": "3. Ответы с цитатами и Abstention",
+      "qa_desc": "Локальная модель в Ollama цитирует фрагменты и честно отказывается от ответа при нехватке данных."
+    },
+    "status": {
+      "backend": "Бэкенд API: подключён",
+      "offline": "Бэкенд API: недоступен",
+      "mode": "нет связи"
+    }
+  },
+  "status": {
+    "ok": "API OK",
+    "offline": "API недоступен",
+    "checking": "Подключение..."
+  },
+  "documents": {
+    "title": "Реестр документов",
+    "subtitle": "Документы, доступные для активной RBAC-роли",
+    "access_level": "Уровень доступа:",
+    "upload": "Загрузить документ",
+    "uploading": "Индексация...",
+    "refresh": "Обновить",
+    "drop": "Перетащите технический документ сюда или нажмите для выбора",
+    "supported": "PDF, TXT, CSV, XLSX · Автоматическая нарезка и индексация в BM25 + FAISS",
+    "upload_success": "Проиндексировано успешно",
+    "table_title": "Проиндексированный корпус",
+    "visible_count": "доступно",
+    "name": "Документ",
+    "status": "Статус индексации",
+    "indexed_badge": "BM25 + FAISS",
+    "role": "RBAC-роль",
+    "type": "Формат",
+    "ingested": "Загружен",
+    "empty": "Для текущей роли пока нет доступных документов"
+  },
+  "retrieval": {
+    "title": "Вопросы и ответы (RAG)",
+    "subtitle": "Гибридный поиск BM25 + FAISS и локальная генерация для роли",
+    "query": "Технический вопрос",
+    "query_placeholder": "Например: какое рабочее давление у насоса HP-200 и интервал замены фильтра?",
+    "top_k": "Top K",
+    "run": "Спросить",
+    "running": "Анализ…",
+    "error_title": "Ошибка запроса",
+    "abstention_title": "Отказ от ответа / Недостаточно данных",
+    "abstention_hint": "В документах, доступных для выбранной RBAC-роли, не найдено подтверждённых фактов по этому вопросу.",
+    "answer_title": "Подтверждённый ответ",
+    "chunks_used": "фрагм.",
+    "citations_title": "Цитаты источников",
+    "sources_count": "источн.",
+    "chunk_label": "Фрагмент",
+    "page_label": "Стр.",
+    "show_fragment": "Раскрыть",
+    "hide_fragment": "Скрыть",
+    "gaps_title": "Примечания по покрытию"
+  },
+  "language": {
+    "current": "Язык"
+  }
+}
